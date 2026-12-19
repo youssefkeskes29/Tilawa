@@ -1,0 +1,33 @@
+node_modules/
+.expo/
+dist/
+web-build/
+build-logs/
+assets-cache/
+eval-data/
+report/
+*.apk
+*.aab
+*.log
+.env*
+!.env.example
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+
+# native build output
+app/android/
+app/ios/
+**/android/build/
+**/android/app/build/
+**/android/.gradle/
+.gradle/
+.kotlin/
+*.jks
+*.keystore
+
+# model files (fetched by `npm run fetch-assets`)
+app/assets/model/*.onnx
+app/assets/model/*.bin
+app/assets/model/*.json
+tools/spike/node_modules/

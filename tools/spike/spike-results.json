@@ -1,0 +1,208 @@
+{
+ "date": "2026-12-09T14:57:34.862Z",
+ "node": "v24.16.0",
+ "cpu": "11th Gen Intel(R) Core(TM) i7-11800H @ 2.30GHz",
+ "nodeLoadMs": 1388,
+ "inputs": [
+  "audio_signal",
+  "length"
+ ],
+ "outputs": [
+  "log_probs"
+ ],
+ "clips": [
+  {
+   "file": "tadabur_078030_r106.wav",
+   "expected": "78:30",
+   "samples16k": 132624,
+   "seconds": 8.289,
+   "timeSteps": 104,
+   "msPerFrame": 79.7,
+   "vocabSize": 1025,
+   "inferMs": 544,
+   "transcript": "فذوقوا فلن نزيدكم الا عذابا",
+   "reference": "فذوقوا فلن نزيدكم الا عذابا",
+   "matched": "78:30",
+   "score": 1,
+   "judge": {
+    "correct": 5,
+    "errors": 0,
+    "uncertain": 0,
+    "insertions": 0,
+    "attempted": 5,
+    "expected": 5
+   },
+   "overallPercent": 100
+  },
+  {
+   "file": "tadabur_023006_r8.wav",
+   "expected": "23:6",
+   "samples16k": 124944,
+   "seconds": 7.809,
+   "timeSteps": 98,
+   "msPerFrame": 79.68,
+   "vocabSize": 1025,
+   "inferMs": 558,
+   "transcript": "الا علي ازواجهم او ما ملكت ايمانهم فانهم غير ملومين",
+   "reference": "الا على ازواجهم او ما ملكت ايمانهم فانهم غير ملومين",
+   "matched": "23:6",
+   "score": 0.98,
+   "judge": {
+    "correct": 10,
+    "errors": 0,
+    "uncertain": 0,
+    "insertions": 0,
+    "attempted": 10,
+    "expected": 10
+   },
+   "overallPercent": 100
+  },
+  {
+   "file": "tadabur_006024_r86.wav",
+   "expected": "6:24",
+   "samples16k": 138384,
+   "seconds": 8.649,
+   "timeSteps": 109,
+   "msPerFrame": 79.35,
+   "vocabSize": 1025,
+   "inferMs": 558,
+   "transcript": "انظر كيف كذبوا علي انفسهم وضل عنهم ما كانوا يفترون",
+   "reference": "انظر كيف كذبوا على انفسهم وضل عنهم ما كانوا يفترون",
+   "matched": "6:24",
+   "score": 1,
+   "judge": {
+    "correct": 10,
+    "errors": 1,
+    "uncertain": 0,
+    "insertions": 0,
+    "attempted": 11,
+    "expected": 11
+   },
+   "overallPercent": 90.9090909090909
+  },
+  {
+   "file": "tadabur_011024_r170.wav",
+   "expected": "11:24",
+   "samples16k": 277600,
+   "seconds": 17.35,
+   "timeSteps": 217,
+   "msPerFrame": 79.95,
+   "vocabSize": 1025,
+   "inferMs": 969,
+   "transcript": "مثل الفريقين كالااعمي والاصم والبصير والسسميع هل يستويان مثلا افلا تذكرون",
+   "reference": "مثل الفريقين كالاعمى والاصم والبصير والسميع هل يستويان مثلا افلا تذكرون",
+   "matched": "11:24",
+   "score": 0.986,
+   "judge": {
+    "correct": 11,
+    "errors": 3,
+    "uncertain": 0,
+    "insertions": 0,
+    "attempted": 14,
+    "expected": 14
+   },
+   "overallPercent": 78.57142857142857
+  },
+  {
+   "file": "tadabur_056064_r90.wav",
+   "expected": "56:64",
+   "samples16k": 108304,
+   "seconds": 6.769,
+   "timeSteps": 85,
+   "msPerFrame": 79.64,
+   "vocabSize": 1025,
+   "inferMs": 409,
+   "transcript": "اانتم تزرعونه ام نحن الزارعون",
+   "reference": "اانتم تزرعونه ام نحن الزارعون",
+   "matched": "56:64",
+   "score": 0.965,
+   "judge": {
+    "correct": 5,
+    "errors": 0,
+    "uncertain": 0,
+    "insertions": 0,
+    "attempted": 5,
+    "expected": 5
+   },
+   "overallPercent": 100
+  },
+  {
+   "file": "tadabur_010007_r65.wav",
+   "expected": "10:7",
+   "samples16k": 279504,
+   "seconds": 17.469,
+   "timeSteps": 219,
+   "msPerFrame": 79.77,
+   "vocabSize": 1025,
+   "inferMs": 939,
+   "transcript": "ان الذين لاا يرجون لقاءنا ورضوا بالحييااه الدنيا واطمانوا بها والين هم عن اياتنا غافلون",
+   "reference": "ان الذين لا يرجون لقاءنا ورضوا بالحياة الدنيا واطمانوا بها والذين هم عن اياتنا غافلون",
+   "matched": "10:7",
+   "score": 0.953,
+   "judge": {
+    "correct": 15,
+    "errors": 0,
+    "uncertain": 0,
+    "insertions": 0,
+    "attempted": 15,
+    "expected": 15
+   },
+   "overallPercent": 100
+  },
+  {
+   "file": "tadabur_019006_r75.wav",
+   "expected": "19:6",
+   "samples16k": 167184,
+   "seconds": 10.449,
+   "timeSteps": 131,
+   "msPerFrame": 79.76,
+   "vocabSize": 1025,
+   "inferMs": 590,
+   "transcript": "يرثني ويرث من ال يعقوب واجعله رب رضييا",
+   "reference": "يرثني ويرث من ال يعقوب واجعله رب رضيا",
+   "matched": "19:6",
+   "score": 0.974,
+   "judge": {
+    "correct": 8,
+    "errors": 1,
+    "uncertain": 0,
+    "insertions": 0,
+    "attempted": 9,
+    "expected": 9
+   },
+   "overallPercent": 88.88888888888889
+  },
+  {
+   "file": "tadabur_018093_r167.wav",
+   "expected": "18:93",
+   "samples16k": 190544,
+   "seconds": 11.909,
+   "timeSteps": 149,
+   "msPerFrame": 79.93,
+   "vocabSize": 1025,
+   "inferMs": 660,
+   "transcript": "حتي اذا بلغ بين السدين وجد من دونهما قوما لا يكادون يفقهون قولا",
+   "reference": "حتى اذا بلغ بين السدين وجد من دونهما قوما لا يكادون يفقهون قولا",
+   "matched": "18:93",
+   "score": 1,
+   "judge": {
+    "correct": 13,
+    "errors": 0,
+    "uncertain": 0,
+    "insertions": 0,
+    "attempted": 13,
+    "expected": 13
+   },
+   "overallPercent": 100
+  }
+ ],
+ "webLoadMs": 1604,
+ "webInferMs": 1789,
+ "web": {
+  "ok": true,
+  "sameShape": true,
+  "maxAbsDiff": 1.923593521118164,
+  "argmaxAgreement": "104/104",
+  "transcript": "فذوقوا فلن نزيدكم الا عذابا"
+ }
+}
